@@ -16,3 +16,4 @@ Projects that are expecting to use this login facility:
 - Grant authorization for different applications
 - Allow registering
 - Support 2FA
+- User management interface
